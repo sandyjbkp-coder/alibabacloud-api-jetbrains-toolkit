@@ -1,0 +1,78 @@
+2024-09-25 Version: 0.0.15-242
+1. Add SDK installation information when generate code sample.
+2. Fix general bugs.
+
+2024-09-23 Version: 0.0.14-242
+1. Support upgrade maven package when existed.
+2. Webview adapts different themes of IDEs.
+3. Support searching and highlighting webview content.
+4. Optimize document layout.
+5. Fix general bugs.
+
+2024-09-10 Version: 0.0.13-242
+1. Support plaintext AK inspections in code.
+2. Fix OLD_EDT deprecate issue.
+3. Support open real code sample file in IDE.
+4. Support i18n.
+5. Fix general bugs.
+
+2024-08-21 Version: 0.0.12-242
+1. Support 2024.2 IntelliJ version.
+2. Support java inlay hints for view API info when coding.
+3. Support global search for OpenAPI and optimize UI of search results.
+4. Support open API debug result in IDE.
+5. Fix general bugs.
+
+2024-08-05 Version: 0.0.11
+1. Support open url in webview with default browser.
+2. Update cloud products category name.
+3. Fix some issue.
+
+2024-07-25 Version: 0.0.10
+1. Provide clearer indication of the current user profile.
+2. Enhance documentation popup of OpenAPI.
+
+2024-06-26 Version: 0.0.9
+1. Add user-agent in header.
+2. Cache metadata for code completion.
+
+2024-05-10 Version: 0.0.8
+1. Upgrade explorer interface.
+2. Fix some issue.
+
+2024-04-25 Version: 0.0.7
+1. Support Go code snippets.
+2. Fix cache issue.
+
+2024-04-18 Version: 0.0.6
+1. Support Python code snippets.
+2. Support auto import of Python packages.
+3. Supports displaying multiple API tabs and wether is deprecated.
+4. Update API page UI Interface.
+5. Support check and upgrade plugin to the latest version when plugin launched with user agreement.
+
+2024-04-10 Version: 0.0.5
+1. Support optional code snippets.
+2. Launch experience satisfaction questionnaire survey.
+3. Optimized the interface of explorer.
+4. Fix some issues.
+
+2024-02-02 Version: 0.0.4
+1. Support SDK code sample auto-completion.
+2. Support switch user profiles through statusBar.
+2. Support credentials visual interaction.
+
+2024-01-16 Version: 0.0.3
+1. Support SDK sample code view.
+2. Support auto import of Maven dependencies.
+3. Update API page.
+4. Fix some bugs.
+
+2023-12-27 Version: 0.0.2
+1. Support refresh operation and loading page.
+2. Support search products and apis.
+3. Support api debug capability and optimize api display interface.
+4. Add cache.
+
+2023-12-12 Version: 0.0.1
+1. Init Project.
